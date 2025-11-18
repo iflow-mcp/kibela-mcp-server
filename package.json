@@ -1,5 +1,5 @@
 {
-  "name": "kibela-mcp-server",
+  "name": "@iflow-mcp/kibela-mcp-server",
   "version": "0.1.0",
   "description": "Kibela MCP Server to manage Kibela's content.",
   "author": "Bit Journey, Inc.",
